@@ -17,7 +17,7 @@ def game_win(user, computer):
         return False
 
 
-print("🎮 Rock Paper Scissors Game")
+print("🎮 Welcome to the Rock Paper Scissors Game")
 print("Type 'st' for stone, 'pa' for paper, 'sc' for scissors")
 print("Type 'exit' or 'q' to quit the game\n")
 
