@@ -1,5 +1,4 @@
 import random
-
 def run_quiz():
     questions = [
         {
